@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BoitaTech — Plataforma de consciência ambiental sobre desmatamento, queimadas e mudanças climáticas na Amazônia." />
+  <meta name="theme-color" content="#060f07" />
+  <meta property="og:title" content="BoitaTech — Consciência Ambiental" />
+  <meta property="og:description" content="Notícias em tempo real sobre desmatamento, queimadas e clima na Amazônia." />
+  <meta property="og:type" content="website" />
+  <title>BoitaTech — Consciência Ambiental</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="denuncias.css" />
+</head>
+<body>
+
+  <div class="custom-cursor" id="customCursor" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Navegação principal">
+    <a href="#inicio" class="nav-logo" aria-label="BoitaTech — ir para o início">
+      <img src="https://i.imgur.com/wFN2oLP.png" alt="Logo BoitaTech" class="logo-img" onerror="this.style.display='none'" />
+      <span class="nav-logo-text">Boita<em>Tech</em></span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#noticias">Notícias</a></li>
+      <li><a href="#categorias">Categorias</a></li>
+      <li><a href="#fontes">Fontes</a></li>
+      <li><a href="#denuncias">Denúncias</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <div class="nav-mobile" id="navMobile" role="dialog" aria-label="Menu mobile" aria-hidden="true">
+    <ul role="list">
+      <li><a href="#inicio"     onclick="closeMobile()">Início</a></li>
+      <li><a href="#noticias"   onclick="closeMobile()">Notícias</a></li>
+      <li><a href="#categorias" onclick="closeMobile()">Categorias</a></li>
+      <li><a href="#fontes"     onclick="closeMobile()">Fontes</a></li>
+      <li><a href="#denuncias"  onclick="closeMobile()">Denúncias</a></li>
+      <li><a href="#sobre"      onclick="closeMobile()">Sobre</a></li>
+    </ul>
+    <div class="nav-mobile-footer">© 2026 BoitaTech</div>
+  </div>
+
+  <section class="hero" id="inicio" aria-label="Introdução">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-particles" aria-hidden="true">
+      <span class="particle"></span>
+      <span class="particle"></span>
+      <span class="particle"></span>
+      <span class="particle"></span>
+      <span class="particle"></span>
+    </div>
+    <svg class="hero-forest" viewBox="0 0 1440 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,200 L0,115 Q55,72 115,105 Q158,52 198,84 Q248,32 298,74 Q348,22 398,66 Q438,14 478,54 Q528,6 578,48 Q618,0 658,44 Q708,-4 758,40 Q798,-4 838,36 Q888,2 938,40 Q978,8 1018,46 Q1068,12 1118,50 Q1158,18 1198,56 Q1248,22 1298,62 Q1348,28 1398,66 L1440,74 L1440,200 Z" fill="rgba(6,15,7,0.92)" />
+      <path d="M0,200 L0,152 Q80,132 162,148 Q244,126 326,144 Q408,122 490,140 Q572,118 654,136 Q736,116 818,134 Q900,116 982,130 Q1064,116 1146,128 Q1228,118 1310,130 L1440,126 L1440,200 Z" fill="rgba(6,15,7,1)" />
+    </svg>
+    <div class="hero-content">
+      <div class="hero-badge" aria-label="Cobertura em tempo real">
+        <div class="pulse-dot" aria-hidden="true"></div>
+        Cobertura em tempo real
+      </div>
+      <h1>
+        A floresta está<br />
+        <span class="accent">pedindo socorro.</span><br />
+        Ouça-a.
+      </h1>
+      <p class="hero-lead">
+        Acompanhe notícias sobre desmatamento, queimadas e mudanças climáticas
+        na Amazônia e no mundo. Informação é o primeiro passo para a preservação.
+      </p>
+      <div class="hero-cta">
+        <a href="#noticias" class="btn-primary">🌿 Explorar Notícias</a>
+        <a href="#denuncias" class="btn-secondary">🚨 Fazer uma Denúncia →</a>
+      </div>
+      <div class="hero-stats" aria-label="Dados sobre o desmatamento">
+        <div class="hero-stat">
+          <div class="number" aria-label="11 mil km² desmatados por ano">11k+</div>
+          <div class="label">km² desmatados/ano</div>
+        </div>
+        <div class="hero-stat">
+          <div class="number" aria-label="70% da biodiversidade em risco">70%</div>
+          <div class="label">da biodiversidade em risco</div>
+        </div>
+        <div class="hero-stat">
+          <div class="number" aria-label="1.8 graus Celsius de aquecimento global">1.8°C</div>
+          <div class="label">aquecimento global médio</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="filters-section" id="categorias" aria-label="Filtrar notícias por categoria">
+    <div class="filters-inner" role="group" aria-label="Categorias">
+      <span class="filters-label" aria-hidden="true">Filtrar:</span>
+      <button class="filter-btn active" data-filter="todos"       aria-pressed="true"><span class="icon" aria-hidden="true">🌎</span> Todos</button>
+      <button class="filter-btn" data-filter="desmatamento"       aria-pressed="false"><span class="icon" aria-hidden="true">🌳</span> Desmatamento</button>
+      <button class="filter-btn" data-filter="queimadas"          aria-pressed="false"><span class="icon" aria-hidden="true">🔥</span> Queimadas</button>
+      <button class="filter-btn" data-filter="amazonia"           aria-pressed="false"><span class="icon" aria-hidden="true">🌿</span> Amazônia</button>
+      <button class="filter-btn" data-filter="clima"              aria-pressed="false"><span class="icon" aria-hidden="true">🌤️</span> Clima</button>
+    </div>
+  </section>
+
+  <section class="news-section" id="noticias" aria-label="Últimas notícias">
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">Últimas <span>Notícias</span></h2>
+        <p class="section-subtitle">Acompanhe em tempo real o que acontece no meio ambiente.</p>
+      </div>
+      <div class="section-meta">
+        <span class="section-count" id="newsCount" aria-live="polite">Carregando…</span>
+        <button class="btn-refresh" id="btnRefresh" aria-label="Atualizar notícias">
+          <span class="refresh-icon" aria-hidden="true">↻</span>
+          Atualizar
+        </button>
+      </div>
+    </div>
+
+    <article class="news-featured reveal" data-category="amazonia" id="featuredCard" role="article" aria-label="Notícia em destaque">
+      <div class="featured-img">
+        <div class="img-placeholder bg-amazon" aria-hidden="true">🌳</div>
+      </div>
+      <div class="featured-content">
+        <span class="card-category cat-amazonia">🌿 Amazônia</span>
+        <h2>Amazônia registra menor índice de desmatamento no primeiro semestre desde 2016</h2>
+        <p>
+          Dados do Instituto Nacional de Pesquisas Espaciais (INPE) indicam redução significativa
+          na taxa de desmatamento na Floresta Amazônica durante os primeiros seis meses do ano,
+          resultado de políticas públicas intensificadas de monitoramento e fiscalização.
+        </p>
+        <div class="card-meta">
+          <div class="meta-info">
+            <span class="meta-source">INPE · Agência Brasil</span>
+            <span class="meta-date">08 Mai 2026</span>
+          </div>
+          <a href="#" class="btn-read" target="_blank" rel="noopener noreferrer">
+            Ler matéria completa →
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <div class="news-grid" id="newsGrid" role="feed" aria-label="Lista de notícias"></div>
+
+    <div class="empty-state" id="emptyState" role="status" aria-live="polite">
+      <div class="empty-icon" aria-hidden="true">🔍</div>
+      <p>Nenhuma notícia encontrada para esta categoria.</p>
+    </div>
+  </section>
+
+  <section class="sources-section" id="fontes" aria-label="Fontes de dados">
+    <div class="sources-inner">
+      <div class="section-header" style="margin-bottom: 2.5rem;">
+        <div>
+          <h2 class="section-title">Nossas <span>Fontes</span></h2>
+          <p class="section-subtitle">Dados verificados em tempo real de instituições científicas e jornalismo independente.</p>
+        </div>
+      </div>
+      <div class="sources-grid">
+        <div class="source-card reveal">
+          <div class="source-icon">🛰️</div>
+          <div class="source-info">
+            <h3>NASA FIRMS</h3>
+            <span class="source-tag">Satélite · Tempo Real</span>
+            <p>Sistema de Informação sobre Incêndios de Recursos do solo da NASA. Monitoramento de focos de calor via satélite VIIRS/Suomi-NPP na Amazônia Legal.</p>
+            <a href="https://firms.modaps.eosdis.nasa.gov" target="_blank" rel="noopener" class="source-link">firms.modaps.eosdis.nasa.gov →</a>
+          </div>
+        </div>
+        <div class="source-card reveal">
+          <div class="source-icon">🌿</div>
+          <div class="source-info">
+            <h3>Mongabay Brasil</h3>
+            <span class="source-tag">Jornalismo Ambiental</span>
+            <p>Jornalismo ambiental independente dedicado à cobertura de florestas tropicais, biodiversidade e questões ambientais no Brasil e na América Latina.</p>
+            <a href="https://brasil.mongabay.com" target="_blank" rel="noopener" class="source-link">brasil.mongabay.com →</a>
+          </div>
+        </div>
+        <div class="source-card reveal">
+          <div class="source-icon">📰</div>
+          <div class="source-info">
+            <h3>Agência Brasil</h3>
+            <span class="source-tag">Imprensa Pública</span>
+            <p>Agência de notícias da EBC (Empresa Brasil de Comunicação). Cobertura oficial de políticas públicas ambientais, legislação e ações governamentais.</p>
+            <a href="https://agenciabrasil.ebc.com.br" target="_blank" rel="noopener" class="source-link">agenciabrasil.ebc.com.br →</a>
+          </div>
+        </div>
+        <div class="source-card reveal">
+          <div class="source-icon">📡</div>
+          <div class="source-info">
+            <h3>INPE</h3>
+            <span class="source-tag">Monitoramento Nacional</span>
+            <p>Instituto Nacional de Pesquisas Espaciais. Referência mundial em monitoramento de desmatamento e queimadas por satélite no Brasil (PRODES / DETER).</p>
+            <a href="https://www.gov.br/inpe" target="_blank" rel="noopener" class="source-link">gov.br/inpe →</a>
+          </div>
+        </div>
+        <div class="source-card reveal">
+          <div class="source-icon">🌤️</div>
+          <div class="source-info">
+            <h3>OpenWeatherMap</h3>
+            <span class="source-tag">Clima · API</span>
+            <p>Plataforma global de dados meteorológicos em tempo real. Fornece temperatura, umidade, vento e condições climáticas atuais para Manaus e região.</p>
+            <a href="https://openweathermap.org" target="_blank" rel="noopener" class="source-link">openweathermap.org →</a>
+          </div>
+        </div>
+        <div class="source-card reveal">
+          <div class="source-icon">☁️</div>
+          <div class="source-info">
+            <h3>Google Cloud</h3>
+            <span class="source-tag">Infraestrutura</span>
+            <p>Infraestrutura de Cloud Functions que agrega e processa os dados em tempo real de todas as fontes acima, entregando os resultados ao front-end.</p>
+            <a href="https://cloud.google.com/functions" target="_blank" rel="noopener" class="source-link">cloud.google.com →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="denuncias-section" id="denuncias" aria-label="Fazer uma denúncia ambiental">
+    <div class="denuncias-inner">
+      <div class="denuncias-header">
+        <div class="denuncias-badge">
+          <span aria-hidden="true">🚨</span> Canal de Denúncias
+        </div>
+        <h2>
+          Viu algo errado?<br />
+          <span class="accent">Denuncie agora.</span>
+        </h2>
+        <p>
+          Registre crimes ambientais como desmatamento ilegal, queimadas criminosas, descarte irregular
+          ou invasão de terras indígenas. Todas as denúncias são anônimas por padrão.
+        </p>
+      </div>
+
+      <div class="denuncias-layout">
+        <div class="denuncias-form-wrap">
+          <div class="form-steps" aria-label="Etapas do formulário">
+            <div class="form-step active" data-step="1">
+              <div class="step-num">1</div>
+              <div class="step-label">Tipo</div>
+            </div>
+            <div class="form-step-divider"></div>
+            <div class="form-step" data-step="2">
+              <div class="step-num">2</div>
+              <div class="step-label">Local</div>
+            </div>
+            <div class="form-step-divider"></div>
+            <div class="form-step" data-step="3">
+              <div class="step-num">3</div>
+              <div class="step-label">Detalhes</div>
+            </div>
+            <div class="form-step-divider"></div>
+            <div class="form-step" data-step="4">
+              <div class="step-num">4</div>
+              <div class="step-label">Envio</div>
+            </div>
+          </div>
+
+          <div class="form-panel active" id="formStep1">
+            <h3 class="form-panel-title">Qual tipo de ocorrência?</h3>
+            <div class="tipo-grid" role="group" aria-label="Tipo de ocorrência">
+              <label class="tipo-option">
+                <input type="radio" name="tipoDenuncia" value="desmatamento" />
+                <span class="tipo-icon">🌳</span>
+                <span class="tipo-label">Desmatamento Ilegal</span>
+              </label>
+              <label class="tipo-option">
+                <input type="radio" name="tipoDenuncia" value="queimada" />
+                <span class="tipo-icon">🔥</span>
+                <span class="tipo-label">Queimada Criminosa</span>
+              </label>
+              <label class="tipo-option">
+                <input type="radio" name="tipoDenuncia" value="caca" />
+                <span class="tipo-icon">🐾</span>
+                <span class="tipo-label">Caça/Tráfico de Animais</span>
+              </label>
+              <label class="tipo-option">
+                <input type="radio" name="tipoDenuncia" value="garimpo" />
+                <span class="tipo-icon">⛏️</span>
+                <span class="tipo-label">Garimpo Ilegal</span>
+              </label>
+              <label class="tipo-option">
+                <input type="radio" name="tipoDenuncia" value="poluicao" />
+                <span class="tipo-icon">☣️</span>
+                <span class="tipo-label">Poluição / Descarte</span>
+              </label>
+              <label class="tipo-option">
+                <input type="radio" name="tipoDenuncia" value="outro" />
+                <span class="tipo-icon">⚠️</span>
+                <span class="tipo-label">Outro Crime Ambiental</span>
+              </label>
+            </div>
+            <div class="form-nav">
+              <span></span>
+              <button class="btn-form-next" id="step1Next" disabled>Próximo →</button>
+            </div>
+          </div>
+
+          <div class="form-panel" id="formStep2">
+            <h3 class="form-panel-title">Onde ocorreu?</h3>
+            <div class="form-fields">
+              <div class="field-group">
+                <label for="dEstado">Estado *</label>
+                <select id="dEstado" required>
+                  <option value="">Selecione o estado…</option>
+                  <option value="AC">Acre</option>
+                  <option value="AL">Alagoas</option>
+                  <option value="AP">Amapá</option>
+                  <option value="AM" selected>Amazonas</option>
+                  <option value="BA">Bahia</option>
+                  <option value="CE">Ceará</option>
+                  <option value="DF">Distrito Federal</option>
+                  <option value="ES">Espírito Santo</option>
+                  <option value="GO">Goiás</option>
+                  <option value="MA">Maranhão</option>
+                  <option value="MT">Mato Grosso</option>
+                  <option value="MS">Mato Grosso do Sul</option>
+                  <option value="MG">Minas Gerais</option>
+                  <option value="PA">Pará</option>
+                  <option value="PB">Paraíba</option>
+                  <option value="PR">Paraná</option>
+                  <option value="PE">Pernambuco</option>
+                  <option value="PI">Piauí</option>
+                  <option value="RJ">Rio de Janeiro</option>
+                  <option value="RN">Rio Grande do Norte</option>
+                  <option value="RS">Rio Grande do Sul</option>
+                  <option value="RO">Rondônia</option>
+                  <option value="RR">Roraima</option>
+                  <option value="SC">Santa Catarina</option>
+                  <option value="SP">São Paulo</option>
+                  <option value="SE">Sergipe</option>
+                  <option value="TO">Tocantins</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="dMunicipio">Município / Cidade *</label>
+                <input type="text" id="dMunicipio" placeholder="Ex: Manaus, Altamira, Santarém…" required />
+              </div>
+              <div class="field-group">
+                <label for="dReferencia">Ponto de Referência <small>(opcional)</small></label>
+                <input type="text" id="dReferencia" placeholder="Ex: Próximo ao km 47 da AM-010, Reserva X…" />
+              </div>
+              <div class="field-group field-half">
+                <label for="dLat">Latitude <small>(opcional)</small></label>
+                <input type="number" id="dLat" placeholder="-3.1019" step="any" />
+              </div>
+              <div class="field-group field-half">
+                <label for="dLon">Longitude <small>(opcional)</small></label>
+                <input type="number" id="dLon" placeholder="-60.0250" step="any" />
+              </div>
+            </div>
+            <div class="form-nav">
+              <button class="btn-form-back" id="step2Back">← Voltar</button>
+              <button class="btn-form-next" id="step2Next">Próximo →</button>
+            </div>
+          </div>
+
+          <div class="form-panel" id="formStep3">
+            <h3 class="form-panel-title">Descreva a ocorrência</h3>
+            <div class="form-fields">
+              <div class="field-group">
+                <label for="dData">Data aproximada *</label>
+                <input type="date" id="dData" required />
+              </div>
+              <div class="field-group">
+                <label for="dDescricao">Descrição detalhada *</label>
+                <textarea id="dDescricao" rows="5" placeholder="Descreva o que você viu: extensão aproximada, equipamentos usados, número de pessoas envolvidas, animais, veículos, etc." required></textarea>
+                <div class="char-counter"><span id="charCount">0</span>/800 caracteres</div>
+              </div>
+              <div class="field-group">
+                <label for="dUrgencia">Nível de urgência</label>
+                <div class="urgencia-btns" role="group">
+                  <button type="button" class="urgencia-btn" data-nivel="baixa">🟢 Baixa</button>
+                  <button type="button" class="urgencia-btn active" data-nivel="media">🟡 Média</button>
+                  <button type="button" class="urgencia-btn" data-nivel="alta">🔴 Alta</button>
+                  <button type="button" class="urgencia-btn" data-nivel="critica">⚠️ Crítica</button>
+                </div>
+              </div>
+              <div class="field-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="dAnonimo" checked />
+                  <span class="checkbox-custom"></span>
+                  Manter denúncia anônima
+                </label>
+              </div>
+            </div>
+            <div class="form-nav">
+              <button class="btn-form-back" id="step3Back">← Voltar</button>
+              <button class="btn-form-next" id="step3Next">Próximo →</button>
+            </div>
+          </div>
+
+          <div class="form-panel" id="formStep4">
+            <h3 class="form-panel-title">Revisar e enviar</h3>
+            <div class="review-box" id="reviewBox"></div>
+            <div class="field-group" style="margin-top:1.5rem">
+              <label class="checkbox-label">
+                <input type="checkbox" id="dConfirma" />
+                <span class="checkbox-custom"></span>
+                Confirmo que as informações são verdadeiras e que esta denúncia pode ser repassada a autoridades ambientais competentes (IBAMA, ICMBio, Polícia Federal).
+              </label>
+            </div>
+            <div class="form-nav">
+              <button class="btn-form-back" id="step4Back">← Voltar</button>
+              <button class="btn-enviar" id="btnEnviar" disabled>
+                <span class="btn-enviar-text">🚨 Enviar Denúncia</span>
+                <span class="btn-enviar-loading" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-success" id="formSuccess" aria-live="polite">
+            <div class="success-icon">✅</div>
+            <h3>Denúncia registrada!</h3>
+            <p>Obrigado por agir pela floresta. Sua denúncia foi registrada com o protocolo:</p>
+            <div class="success-protocol" id="successProtocol"></div>
+            <p class="success-info">
+              Você pode apresentar este protocolo às autoridades ambientais como confirmação de registro.
+              Orgãos como IBAMA, ICMBio e Polícia Federal podem ser acionados diretamente:
+            </p>
+            <div class="success-contacts">
+              <a href="tel:08001001098" class="contact-btn">📞 IBAMA: 0800 61 8080</a>
+              <a href="https://www.gov.br/ibama/denuncias" target="_blank" rel="noopener" class="contact-btn">🌐 Portal IBAMA</a>
+            </div>
+            <button class="btn-nova-denuncia" id="btnNovaDenuncia">+ Nova Denúncia</button>
+          </div>
+        </div>
+
+        <aside class="denuncias-aside" aria-label="Informações sobre denúncias">
+          <div class="aside-card">
+            <div class="aside-card-icon">🔒</div>
+            <h4>Anonimato garantido</h4>
+            <p>Por padrão, nenhum dado de identificação é coletado. Você pode denunciar com segurança.</p>
+          </div>
+          <div class="aside-card">
+            <div class="aside-card-icon">⚡</div>
+            <h4>Protocolo de registro</h4>
+            <p>Cada denúncia recebe um número de protocolo único que pode ser usado para acompanhar o caso com as autoridades.</p>
+          </div>
+          <div class="aside-card aside-card--urgent">
+            <div class="aside-card-icon">🚒</div>
+            <h4>Emergência ativa?</h4>
+            <p>Para incêndios em andamento ou crimes em tempo real, acione imediatamente:</p>
+            <div class="emergency-contacts">
+              <a href="tel:193" class="emergency-btn">🔥 Bombeiros: 193</a>
+              <a href="tel:190" class="emergency-btn">🚔 Polícia: 190</a>
+              <a href="tel:08006168080" class="emergency-btn">📋 IBAMA: 0800 61 8080</a>
+            </div>
+          </div>
+          <div class="aside-card">
+            <div class="aside-card-icon">📊</div>
+            <h4>Estatísticas 2026</h4>
+            <div class="aside-stats">
+              <div class="aside-stat">
+                <strong id="totalDenuncias">0</strong>
+                <span>denúncias registradas</span>
+              </div>
+              <div class="aside-stat">
+                <strong>5</strong>
+                <span>estados monitorados</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer id="sobre" role="contentinfo" aria-label="Rodapé">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="footer-logo" aria-label="BoitaTech — ir para o início">
+          <img src="https://i.imgur.com/wFN2oLP.png" alt="Logo BoitaTech" class="footer-logo-img" onerror="this.style.display='none'" />
+          <h3>Boita<em>Tech</em></h3>
+        </a>
+        <p>
+          Plataforma de conscientização ambiental dedicada a informar sobre
+          desmatamento, queimadas e mudanças climáticas no Brasil e no mundo.
+          Dados em tempo real da NASA, Mongabay Brasil e Agência Brasil.
+        </p>
+        <div class="tech-stack" aria-label="Tecnologias">
+          <span class="tech-badge">HTML5</span>
+          <span class="tech-badge">CSS3</span>
+          <span class="tech-badge">JavaScript</span>
+          <span class="tech-badge">Web Audio API</span>
+          <span class="tech-badge">Google Cloud</span>
+          <span class="tech-badge">NASA FIRMS</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul role="list">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#noticias">Notícias</a></li>
+          <li><a href="#categorias">Categorias</a></li>
+          <li><a href="#fontes">Fontes</a></li>
+          <li><a href="#denuncias">Denúncias</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categorias</h4>
+        <ul role="list">
+          <li><a href="#categorias">Desmatamento</a></li>
+          <li><a href="#categorias">Queimadas</a></li>
+          <li><a href="#categorias">Amazônia</a></li>
+          <li><a href="#categorias">Clima Global</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 BoitaTech — Todos os direitos reservados.</span>
+      <span>Desenvolvido pela <a href="#">Equipe EcoWatch</a> · Projeto Acadêmico</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="denuncias.js"></script>
+
+</body>
+</html>
