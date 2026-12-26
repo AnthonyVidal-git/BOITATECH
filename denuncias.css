@@ -71,6 +71,22 @@
 
 .denuncias-header h2 .accent { color: #ea580c; }
 
+.denuncias-header p a {
+  color: #c2410c;
+  font-weight: 700;
+}
+
+.demo-note {
+  background: #fff7ed;
+  border: 1.5px solid #ea580c;
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  margin-bottom: 28px;
+  color: #7c2d12;
+  font-size: .92rem;
+  line-height: 1.6;
+}
+
 .denuncias-header p {
   font-size: 1rem;
   color: var(--gray-mid);
@@ -581,8 +597,8 @@
 }
 
 .success-info {
-  font-size: .84rem !important;
-  color: var(--gray-light) !important;
+  font-size: .92rem !important;
+  color: var(--gray-mid) !important;
   margin-bottom: 24px !important;
 }
 

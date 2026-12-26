@@ -36,7 +36,7 @@ const URGENCIA_LABELS = {
 function gerarProtocolo() {
   const ano       = new Date().getFullYear();
   const aleatorio = Math.random().toString(36).toUpperCase().slice(2, 8);
-  return `BT${String(totalDenuncias + 1).padStart(2, '0')}-${ano}-${aleatorio}`;
+  return `EXEMPLO-${ano}-${aleatorio}`;
 }
 
 function formatarData(iso) {
@@ -170,7 +170,7 @@ async function enviarDenuncia() {
   const confirma = document.getElementById('dConfirma')?.checked;
   if (!confirma) {
     if (typeof showToast === 'function') {
-      showToast('Confirme as informações antes de enviar.', '⚠️', 3000);
+      showToast('Marque a caixa para continuar.', '⚠️', 3000);
     }
     return;
   }
@@ -190,7 +190,7 @@ async function enviarDenuncia() {
 
     if (typeof soundSend === 'function') soundSend();
     if (typeof showToast === 'function') {
-      showToast(`Denúncia enviada! Protocolo: ${protocolo}`, '🚨', 5000);
+      showToast('Demonstração concluída. Nenhuma denúncia foi enviada.', 'ℹ️', 5000);
     }
 
     console.info(`[BoitaTech Denúncias] Protocolo: ${protocolo}`, formState);
@@ -199,7 +199,7 @@ async function enviarDenuncia() {
     console.error('[BoitaTech Denúncias] Erro ao enviar:', err);
     if (typeof soundError === 'function') soundError();
     if (typeof showToast === 'function') {
-      showToast('Erro ao enviar. Tente novamente.', '⚠️', 4000);
+      showToast('Algo deu errado. Tente de novo.', '⚠️', 4000);
     }
     btnEnviar.classList.remove('loading');
     btnEnviar.disabled = false;

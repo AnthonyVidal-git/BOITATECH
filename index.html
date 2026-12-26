@@ -81,7 +81,7 @@
       </p>
       <div class="hero-cta">
         <a href="#noticias" class="btn-primary">🌿 Explorar Notícias</a>
-        <a href="#denuncias" class="btn-secondary">🚨 Fazer uma Denúncia →</a>
+        <a href="#denuncias" class="btn-secondary">🚨 Como denunciar →</a>
       </div>
       <div class="hero-stats" aria-label="Dados sobre o desmatamento">
         <div class="hero-stat">
@@ -225,24 +225,29 @@
     </div>
   </section>
 
-  <section class="denuncias-section" id="denuncias" aria-label="Fazer uma denúncia ambiental">
+  <section class="denuncias-section" id="denuncias" aria-label="Como denunciar um crime ambiental">
     <div class="denuncias-inner">
       <div class="denuncias-header">
         <div class="denuncias-badge">
-          <span aria-hidden="true">🚨</span> Canal de Denúncias
+          <span aria-hidden="true">🚨</span> Como denunciar
         </div>
         <h2>
           Viu algo errado?<br />
-          <span class="accent">Denuncie agora.</span>
+          <span class="accent">Denuncie ao IBAMA.</span>
         </h2>
         <p>
-          Registre crimes ambientais como desmatamento ilegal, queimadas criminosas, descarte irregular
-          ou invasão de terras indígenas. Todas as denúncias são anônimas por padrão.
+          Para denunciar desmatamento ilegal, queimadas criminosas ou descarte irregular, ligue para
+          <a href="tel:08000618080">0800 061 8080</a> ou use o
+          <a href="https://www.gov.br/pt-br/servicos/apresentar-denuncia-ambiental" target="_blank" rel="noopener">site do governo</a>.
         </p>
       </div>
 
       <div class="denuncias-layout">
         <div class="denuncias-form-wrap">
+          <p class="demo-note" role="note">
+            <strong>Este formulário é uma demonstração.</strong>
+            Ele mostra como o canal funcionaria e não envia denúncias.
+          </p>
           <div class="form-steps" aria-label="Etapas do formulário">
             <div class="form-step active" data-step="1">
               <div class="step-num">1</div>
@@ -261,7 +266,7 @@
             <div class="form-step-divider"></div>
             <div class="form-step" data-step="4">
               <div class="step-num">4</div>
-              <div class="step-label">Envio</div>
+              <div class="step-label">Revisão</div>
             </div>
           </div>
 
@@ -389,7 +394,7 @@
                 <label class="checkbox-label">
                   <input type="checkbox" id="dAnonimo" checked />
                   <span class="checkbox-custom"></span>
-                  Manter denúncia anônima
+                  Simular denúncia anônima
                 </label>
               </div>
             </div>
@@ -400,51 +405,51 @@
           </div>
 
           <div class="form-panel" id="formStep4">
-            <h3 class="form-panel-title">Revisar e enviar</h3>
+            <h3 class="form-panel-title">Revisar</h3>
             <div class="review-box" id="reviewBox"></div>
             <div class="field-group" style="margin-top:1.5rem">
               <label class="checkbox-label">
                 <input type="checkbox" id="dConfirma" />
                 <span class="checkbox-custom"></span>
-                Confirmo que as informações são verdadeiras e que esta denúncia pode ser repassada a autoridades ambientais competentes (IBAMA, ICMBio, Polícia Federal).
+                Entendo que este formulário é uma demonstração e não envia denúncias.
               </label>
             </div>
             <div class="form-nav">
               <button class="btn-form-back" id="step4Back">← Voltar</button>
               <button class="btn-enviar" id="btnEnviar" disabled>
-                <span class="btn-enviar-text">🚨 Enviar Denúncia</span>
+                <span class="btn-enviar-text">Concluir demonstração</span>
                 <span class="btn-enviar-loading" aria-hidden="true"></span>
               </button>
             </div>
           </div>
 
           <div class="form-success" id="formSuccess" aria-live="polite">
-            <div class="success-icon">✅</div>
-            <h3>Denúncia registrada!</h3>
-            <p>Obrigado por agir pela floresta. Sua denúncia foi registrada com o protocolo:</p>
+            <div class="success-icon">ℹ️</div>
+            <h3>Nenhuma denúncia foi enviada</h3>
+            <p>Você chegou ao fim da demonstração. Em um canal de verdade, apareceria um protocolo como este:</p>
             <div class="success-protocol" id="successProtocol"></div>
             <p class="success-info">
-              Você pode apresentar este protocolo às autoridades ambientais como confirmação de registro.
-              Orgãos como IBAMA, ICMBio e Polícia Federal podem ser acionados diretamente:
+              Este código é só um exemplo e não vale como registro.
+              Se você viu um crime ambiental, denuncie ao IBAMA:
             </p>
             <div class="success-contacts">
-              <a href="tel:08001001098" class="contact-btn">📞 IBAMA: 0800 61 8080</a>
-              <a href="https://www.gov.br/ibama/denuncias" target="_blank" rel="noopener" class="contact-btn">🌐 Portal IBAMA</a>
+              <a href="tel:08000618080" class="contact-btn">📞 IBAMA: 0800 061 8080</a>
+              <a href="https://www.gov.br/pt-br/servicos/apresentar-denuncia-ambiental" target="_blank" rel="noopener" class="contact-btn">🌐 Denunciar pelo gov.br</a>
             </div>
-            <button class="btn-nova-denuncia" id="btnNovaDenuncia">+ Nova Denúncia</button>
+            <button class="btn-nova-denuncia" id="btnNovaDenuncia">Testar de novo</button>
           </div>
         </div>
 
         <aside class="denuncias-aside" aria-label="Informações sobre denúncias">
           <div class="aside-card">
             <div class="aside-card-icon">🔒</div>
-            <h4>Anonimato garantido</h4>
-            <p>Por padrão, nenhum dado de identificação é coletado. Você pode denunciar com segurança.</p>
+            <h4>Nada sai do navegador</h4>
+            <p>O que você digita aqui não é enviado nem salvo. No IBAMA, dá para denunciar com ou sem identificação.</p>
           </div>
           <div class="aside-card">
-            <div class="aside-card-icon">⚡</div>
-            <h4>Protocolo de registro</h4>
-            <p>Cada denúncia recebe um número de protocolo único que pode ser usado para acompanhar o caso com as autoridades.</p>
+            <div class="aside-card-icon">📋</div>
+            <h4>Protocolo de verdade</h4>
+            <p>Só o canal oficial registra a denúncia. Quem se identifica recebe a resposta pela plataforma Fala.BR.</p>
           </div>
           <div class="aside-card aside-card--urgent">
             <div class="aside-card-icon">🚒</div>
@@ -453,21 +458,7 @@
             <div class="emergency-contacts">
               <a href="tel:193" class="emergency-btn">🔥 Bombeiros: 193</a>
               <a href="tel:190" class="emergency-btn">🚔 Polícia: 190</a>
-              <a href="tel:08006168080" class="emergency-btn">📋 IBAMA: 0800 61 8080</a>
-            </div>
-          </div>
-          <div class="aside-card">
-            <div class="aside-card-icon">📊</div>
-            <h4>Estatísticas 2026</h4>
-            <div class="aside-stats">
-              <div class="aside-stat">
-                <strong id="totalDenuncias">0</strong>
-                <span>denúncias registradas</span>
-              </div>
-              <div class="aside-stat">
-                <strong>5</strong>
-                <span>estados monitorados</span>
-              </div>
+              <a href="tel:08000618080" class="emergency-btn">📋 IBAMA: 0800 061 8080</a>
             </div>
           </div>
         </aside>
